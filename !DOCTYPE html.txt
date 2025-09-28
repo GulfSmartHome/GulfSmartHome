@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بيت ذكي</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 20px 10px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    .products {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+    .product {
+      background-color: white;
+      width: 90%;
+      max-width: 350px;
+      margin: 10px 0;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 15px;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .product h2 {
+      font-size: 18px;
+      margin: 10px 0 5px 0;
+    }
+    .product p {
+      font-size: 14px;
+      color: #555;
+    }
+    .btn {
+      display: inline-block;
+      margin: 15px 0;
+      padding: 10px 20px;
+      background-color: #4CAF50;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🏠 خلي بيتك ذكي مع أحدث الأجهزة الذكية</h1>
+  <p>Make your home smarter with the latest smart gadgets</p>
+</header>
+
+<div class="products">
+  <div class="product">
+    <img src="https://via.placeholder.com/300x200.png?text=جهاز+ذكي+للإضاءة" alt="جهاز ذكي للإضاءة">
+    <h2>جهاز ذكي للتحكم في الإضاءة</h2>
+    <p>Smart device to control your lighting easily.</p>
+    <a href="https://example.com" class="btn">اكتشف المزيد</a>
+  </div>
+
+  <div class="product">
+    <img src="https://via.placeholder.com/300x200.png?text=كاميرا+ذكية" alt="كاميرا ذكية">
+    <h2>كاميرا ذكية للمراقبة</h2>
+    <p>Smart home camera for safety and convenience.</p>
+    <a href="https://example.com" class="btn">اكتشف المزيد</a>
+  </div>
+
+  <div class="product">
+    <img src="https://via.placeholder.com/300x200.png?text=جهاز+تحكم+ذكي" alt="جهاز تحكم ذكي">
+    <h2>جهاز تحكم ذكي للمنزل</h2>
+    <p>Make your home smarter & more comfortable.</p>
+    <a href="https://example.com" class="btn">اكتشف المزيد</a>
+  </div>
+</div>
+
+</body>
+</html>
